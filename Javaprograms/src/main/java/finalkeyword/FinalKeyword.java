@@ -1,0 +1,11 @@
+package finalkeyword;
+
+public class FinalKeyword {
+
+	final int a = 12;
+	
+	public static void main(String[] args) {
+		
+	}
+
+}
